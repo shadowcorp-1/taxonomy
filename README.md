@@ -2,8 +2,6 @@
 
 # The Complete Software Category List
 
-Numbering scheme: **Section → Sub-section → Table rows**. Format is consistent throughout: `Category | What It Is`. No section summaries.
-
 ---
 
 ## 1. Infrastructure, Cloud & Compute
